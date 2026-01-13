@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de Tareas</title>
+
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <main>
+        <div id="todo-container">
+
+            <h1>Lista de Tareas</h1>
+
+            <!-- Formulario -->
+            <div id="todo-form">
+                <input
+                    type="text"
+                    id="input-box"
+                    placeholder="Agregar tarea"
+                    autocomplete="off"
+                />
+              <button id="input-button" type="button">+</button>
+             </div>
+
+            <!-- Error -->
+            <p id="form-error" class="form-error" style="display: none;">
+                * Este campo no puede estar vacío
+            </p>
+
+            <!-- Lista de tareas -->
+            <ul id="task-list"></ul>
+
+            <hr />
+
+            <!-- Contadores -->
+            <div class="counter-container">
+                Total:
+                <span id="total-counter">0</span> |
+                Completadas:
+                <span id="completed-counter">0</span> |
+                Incompletas:
+                <span id="uncompleted-counter">0</span>
+            </div>
+
+         
+
+        </div>
+    </main>
+
+    
+   <script type="module" src="index.js"></script>
+
+</body>
+</html>
